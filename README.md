@@ -1,6 +1,22 @@
 # Alberta Oil & Gas Production Analysis
 **Tools:** SQL (SQLite) · Power BI · Python · DB Browser for SQLite
 
+## Power BI Report
+
+![Dashboard](dashboard.png)
+
+One-page report built on the same data. All numbers use explicit DAX measures
+and reconcile to the SQL output (total oil 7,210,340 m3; total gas 16,266,262 e3m3).
+
+- Avg active wells per month (4,581): averages monthly well totals; a plain sum
+  would count well-months (~275K), which was my first mistake and is now fixed.
+- Monthly trend by region uses actual dates; the seasonality chart combines all
+  five years by calendar month.
+- Decline table compares 2020 vs 2024 by region (total -20.3%, Southern Alberta -43.6%).
+- Slicers: Year, Facility Type, Region.
+
+Note: the data is synthetic, generated with Python and modelled on AER reporting.
+
 ## Project Overview
 Analyzed a synthetic Alberta oil and gas production dataset structured to mirror 
 Alberta Energy Regulator (AER) conventional volumetrics reporting conventions. 
@@ -20,16 +36,14 @@ See DATA_GENERATION.md for full methodology.
 - Which operators maintain the highest uptime hours?
 
 ## Key Findings
-- Athabasca accounts for nearly 50% of total oil production — consistent with 
+- Athabasca accounts for nearly 41% of total oil production — consistent with 
   its role as Alberta's primary oil sands region
 - Southern Alberta shows the steepest production decline at approximately 14% 
   annually — identifying it as the most underperforming producing region
-- Oil Sands Facilities produce 2.8x more oil than conventional Batteries — 
+- Oil Sands Facilities produce 2.3x more oil than conventional Batteries — 
   reflecting the thermal SAGD production profile of bitumen operations
-- July consistently records peak production while January is the lowest month — 
+- July consistently records peak production while December is the lowest month — 
   confirming a strong seasonal pattern driven by Alberta's operational climate
-- Southern Alberta has the highest water-to-oil ratio — indicating mature, 
-  less efficient wells requiring more water handling infrastructure
 
 ## Business Recommendation
 Southern Alberta requires strategic review — its steep decline rate combined 
