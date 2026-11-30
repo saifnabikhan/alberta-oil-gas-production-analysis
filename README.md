@@ -3,7 +3,7 @@
 
 ## Power BI Report
 
-![Dashboard](dashboard.png)
+![Dashboard](capture.png)
 
 One-page report built on the same data. All numbers use explicit DAX measures
 and reconcile to the SQL output (total oil 7,210,340 m3; total gas 16,266,262 e3m3).
